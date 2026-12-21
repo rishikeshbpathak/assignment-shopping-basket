@@ -2,7 +2,7 @@
 
 A simple shopping basket app. Pick products, and the bill is worked out for you, with special offers applied automatically.
 
-Live demo: 
+Live demo: https://assignment-shopping-basket.vercel.app/
 
 ## What it does
 
@@ -23,7 +23,7 @@ React, TypeScript, Redux Toolkit, Tailwind CSS and Vite.
 You need Node.js 20 or newer.
 
 ```bash
-git clone (your repo link)
+git clone (https://github.com/rishikeshbpathak/assignment-shopping-basket)
 cd shopping-basket
 npm install
 npm run dev
